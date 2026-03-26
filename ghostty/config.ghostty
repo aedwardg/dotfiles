@@ -1,0 +1,71 @@
+# The template does not set any default options, since Ghostty ships
+# with sensible defaults for all options. Users should only need to set
+# options that they want to change from the default.
+#
+# Run `ghostty +show-config --default --docs` to view a list of
+# all available config options and their default values.
+#
+# Additionally, each config option is also explained in detail
+# on Ghostty's website, at https://ghostty.org/docs/config.
+
+# Config syntax crash course
+# ==========================
+# # The config file consists of simple key-value pairs,
+# # separated by equals signs.
+# font-family = Iosevka
+# window-padding-x = 2
+#
+# # Spacing around the equals sign does not matter.
+# # All of these are identical:
+# key=value
+# key= value
+# key =value
+# key = value
+
+theme = Nord
+shell-integration-features = no-cursor
+cursor-style = block
+
+bell-features = system,audio,attention,title,border
+
+# KEYBINDS
+###############
+#
+# splits
+keybind = ctrl+b>r=new_split:right
+keybind = ctrl+b>d=new_split:down
+keybind = ctrl+b>k=goto_split:up
+keybind = ctrl+b>j=goto_split:down
+keybind = ctrl+b>h=goto_split:left
+keybind = ctrl+b>l=goto_split:right
+keybind = ctrl+b>n=goto_split:next
+keybind = ctrl+b>b=goto_split:previous
+keybind = ctrl+b>z=toggle_split_zoom
+keybind = ctrl+b>enter=equalize_splits
+
+# tabs
+keybind = ctrl+b>digit_1=goto_tab:1
+keybind = ctrl+b>1=goto_tab:1
+keybind = ctrl+b>digit_2=goto_tab:2
+keybind = ctrl+b>2=goto_tab:2
+keybind = ctrl+b>digit_3=goto_tab:3
+keybind = ctrl+b>3=goto_tab:3
+keybind = ctrl+b>digit_4=goto_tab:4
+keybind = ctrl+b>4=goto_tab:4
+keybind = ctrl+b>digit_5=goto_tab:5
+keybind = ctrl+b>5=goto_tab:5
+keybind = ctrl+b>digit_6=goto_tab:6
+keybind = ctrl+b>6=goto_tab:6
+keybind = ctrl+b>digit_7=goto_tab:7
+keybind = ctrl+b>7=goto_tab:7
+keybind = ctrl+b>digit_8=goto_tab:8
+keybind = ctrl+b>8=goto_tab:8
+keybind = ctrl+b>9=last_tab
+keybind = ctrl+b>x=close_surface
+keybind = ctrl+b>c=new_tab
+keybind = ctrl+b>p=previous_tab
+keybind = ctrl+b>t=next_tab
+keybind = ctrl+b>,=prompt_tab_title
+
+#################
+
